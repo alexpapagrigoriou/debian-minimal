@@ -5,7 +5,7 @@ set -e
 sudo apt update
 
 sudo apt install -y build-essential fastfetch less feh man-db manpages \
-    tree xclip git git-filter-repo zsh curl wget fonts-powerline ripgrep fd-find \
+    tree maim xclip git git-filter-repo zsh curl wget fonts-powerline ripgrep fd-find \
     bc procps coreutils gawk sed grep xss-lock dunst libnotify-bin \
     gcc clang make bear gdb valgrind \
     openjdk-25-jdk \
